@@ -26,16 +26,16 @@ journalctl -u snowflake.service \
     --until "${DATE} 23:59:59" \
     --no-pager > "$TMP"
 
-CONNECTIONS=$(grep -o 'there were [0-9]* completed successful connections' "$TMP" \
-| grep -o '[0-9]*' | awk '{sum += $1} END {print sum+0}')
+CONNECTIONS=$({ grep -o 'there were [0-9]* completed successful connections' "$TMP" || true; } \
+| { grep -o '[0-9]*' || true; } | awk '{sum += $1} END {print sum+0}')
 
-ACTIVE_HOURS=$(grep -c "completed successful connections" "$TMP")
+ACTIVE_HOURS=$(grep -c "completed successful connections" "$TMP" || true)
 
-DOWNLOAD_KB=$(grep -o 'Traffic Relayed ↓ [0-9.]*' "$TMP" \
-| grep -o '[0-9.]*' | awk '{sum += $1} END {print sum+0}')
+DOWNLOAD_KB=$({ grep -o 'Traffic Relayed ↓ [0-9.]*' "$TMP" || true; } \
+| { grep -o '[0-9.]*' || true; } | awk '{sum += $1} END {print sum+0}')
 
-UPLOAD_KB=$(grep -o '↑ [0-9.]*' "$TMP" \
-| grep -o '[0-9.]*' | awk '{sum += $1} END {print sum+0}')
+UPLOAD_KB=$({ grep -o '↑ [0-9.]*' "$TMP" || true; } \
+| { grep -o '[0-9.]*' || true; } | awk '{sum += $1} END {print sum+0}')
 
 UPLOAD_GB=$(awk "BEGIN {printf \"%.6f\", ${UPLOAD_KB:-0}/1024/1024}")
 DOWNLOAD_GB=$(awk "BEGIN {printf \"%.6f\", ${DOWNLOAD_KB:-0}/1024/1024}")
