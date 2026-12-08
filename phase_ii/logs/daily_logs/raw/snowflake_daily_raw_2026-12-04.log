@@ -1,0 +1,22 @@
+Dec 04 10:16:57 mac systemd[1]: /etc/systemd/system/snowflake.service:10: Special user nobody configured, this is not safe!
+Dec 04 10:16:59 mac systemd[1]: Started Tor Snowflake Proxy.
+Dec 04 10:16:59 mac snowflake-proxy[849]: 2026/12/04 10:16:59 Using geoip file  /usr/share/tor/geoip  with checksum 2fc65bc2505bf6122d751cd4b50e44dda6544701
+Dec 04 10:16:59 mac snowflake-proxy[849]: 2026/12/04 10:16:59 Loaded  402502  entries into table
+Dec 04 10:16:59 mac snowflake-proxy[849]: 2026/12/04 10:16:59 Using geoip file  /usr/share/tor/geoip6  with checksum b03208cfcb1510b25a186c978613cd8d549318f9
+Dec 04 10:16:59 mac snowflake-proxy[849]: 2026/12/04 10:16:59 Loaded  281744  entries into table
+Dec 04 10:16:59 mac snowflake-proxy[849]: 2026/12/04 04:46:59 Proxy starting
+Dec 04 10:16:59 mac snowflake-proxy[849]: 2026/12/04 04:46:59 NAT type: unknown
+Dec 04 11:16:59 mac snowflake-proxy[849]: 2026/12/04 05:46:59 In the last 1h0m0s, there were 22 completed successful connections. Traffic Relayed ↓ 55630 KB (15.45 KB/s), ↑ 7466 KB (2.07 KB/s).
+Dec 04 12:16:59 mac snowflake-proxy[849]: 2026/12/04 06:46:59 In the last 1h0m0s, there were 19 completed successful connections. Traffic Relayed ↓ 52827 KB (14.67 KB/s), ↑ 7750 KB (2.15 KB/s).
+Dec 04 13:16:59 mac snowflake-proxy[849]: 2026/12/04 07:46:59 In the last 1h0m0s, there were 26 completed successful connections. Traffic Relayed ↓ 191817 KB (53.28 KB/s), ↑ 13575 KB (3.77 KB/s).
+Dec 04 14:16:59 mac snowflake-proxy[849]: 2026/12/04 08:46:59 In the last 1h0m0s, there were 0 completed successful connections. Traffic Relayed ↓ 0 KB (0.00 KB/s), ↑ 0 KB (0.00 KB/s).
+Dec 04 15:16:59 mac snowflake-proxy[849]: 2026/12/04 09:46:59 In the last 1h0m0s, there were 15 completed successful connections. Traffic Relayed ↓ 12301 KB (3.42 KB/s), ↑ 6388 KB (1.77 KB/s).
+Dec 04 16:16:59 mac snowflake-proxy[849]: 2026/12/04 10:46:59 In the last 1h0m0s, there were 9 completed successful connections. Traffic Relayed ↓ 1832 KB (0.51 KB/s), ↑ 7153 KB (1.99 KB/s).
+Dec 04 17:16:59 mac snowflake-proxy[849]: 2026/12/04 11:46:59 In the last 1h0m0s, there were 0 completed successful connections. Traffic Relayed ↓ 0 KB (0.00 KB/s), ↑ 0 KB (0.00 KB/s).
+Dec 04 18:16:59 mac snowflake-proxy[849]: 2026/12/04 12:46:59 In the last 1h0m0s, there were 0 completed successful connections. Traffic Relayed ↓ 0 KB (0.00 KB/s), ↑ 0 KB (0.00 KB/s).
+Dec 04 19:16:59 mac snowflake-proxy[849]: 2026/12/04 13:46:59 In the last 1h0m0s, there were 12 completed successful connections. Traffic Relayed ↓ 50345 KB (13.98 KB/s), ↑ 5154 KB (1.43 KB/s).
+Dec 04 20:16:59 mac snowflake-proxy[849]: 2026/12/04 14:46:59 In the last 1h0m0s, there were 16 completed successful connections. Traffic Relayed ↓ 61951 KB (17.21 KB/s), ↑ 6147 KB (1.71 KB/s).
+Dec 04 21:00:49 mac systemd[1]: Stopping Tor Snowflake Proxy...
+Dec 04 21:00:49 mac systemd[1]: snowflake.service: Deactivated successfully.
+Dec 04 21:00:49 mac systemd[1]: Stopped Tor Snowflake Proxy.
+Dec 04 21:00:49 mac systemd[1]: snowflake.service: Consumed 7min 30.766s CPU time over 10h 43min 50.471s wall clock time, 307M memory peak.
