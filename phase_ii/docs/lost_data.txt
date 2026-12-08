@@ -27,3 +27,10 @@ Period: 24/07/2026 - 27/07/2026
 Type: All logs
 Reason: Internet issue. Sudden 0 connections. Reported in Tor forum (official). Change of DNS from 61.1.1.1 (BSNL) to 1.1.1.1 (Cloudfare) solved, but just a correlation and not causation.
 Compensation: None.
+
+# Entry 5
+
+Period - 27/11/2026 and 06/12/2026
+Type: All logs
+Reason: Travel 
+Compensation: None
