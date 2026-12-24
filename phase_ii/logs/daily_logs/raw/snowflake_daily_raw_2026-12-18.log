@@ -1,0 +1,25 @@
+Dec 18 06:24:23 mac systemd[1]: /etc/systemd/system/snowflake.service:10: Special user nobody configured, this is not safe!
+Dec 18 06:24:25 mac systemd[1]: Started Tor Snowflake Proxy.
+Dec 18 06:24:25 mac snowflake-proxy[846]: 2026/12/18 06:24:25 Using geoip file  /usr/share/tor/geoip  with checksum 0d8470fc6f5e9f428aa217fa780aee0b61787365
+Dec 18 06:24:25 mac snowflake-proxy[846]: 2026/12/18 06:24:25 Loaded  404941  entries into table
+Dec 18 06:24:25 mac snowflake-proxy[846]: 2026/12/18 06:24:25 Using geoip file  /usr/share/tor/geoip6  with checksum 35fb911108e1a479311462cab7502b8154e5023f
+Dec 18 06:24:25 mac snowflake-proxy[846]: 2026/12/18 06:24:25 Loaded  288832  entries into table
+Dec 18 06:24:25 mac snowflake-proxy[846]: 2026/12/18 00:54:25 Proxy starting
+Dec 18 06:24:25 mac snowflake-proxy[846]: 2026/12/18 00:54:25 NAT type: unknown
+Dec 18 07:24:25 mac snowflake-proxy[846]: 2026/12/18 01:54:25 In the last 1h0m0s, there were 10 completed successful connections. Traffic Relayed ↓ 12790 KB (3.55 KB/s), ↑ 2567 KB (0.71 KB/s).
+Dec 18 08:24:25 mac snowflake-proxy[846]: 2026/12/18 02:54:25 In the last 1h0m0s, there were 12 completed successful connections. Traffic Relayed ↓ 111812 KB (31.06 KB/s), ↑ 7907 KB (2.20 KB/s).
+Dec 18 09:24:25 mac snowflake-proxy[846]: 2026/12/18 03:54:25 In the last 1h0m0s, there were 6 completed successful connections. Traffic Relayed ↓ 49584 KB (13.77 KB/s), ↑ 4948 KB (1.37 KB/s).
+Dec 18 10:24:25 mac snowflake-proxy[846]: 2026/12/18 04:54:25 In the last 1h0m0s, there were 19 completed successful connections. Traffic Relayed ↓ 13348 KB (3.71 KB/s), ↑ 3049 KB (0.85 KB/s).
+Dec 18 11:24:25 mac snowflake-proxy[846]: 2026/12/18 05:54:25 In the last 1h0m0s, there were 16 completed successful connections. Traffic Relayed ↓ 24340 KB (6.76 KB/s), ↑ 4976 KB (1.38 KB/s).
+Dec 18 12:24:25 mac snowflake-proxy[846]: 2026/12/18 06:54:25 In the last 1h0m0s, there were 26 completed successful connections. Traffic Relayed ↓ 11178 KB (3.10 KB/s), ↑ 2681 KB (0.74 KB/s).
+Dec 18 13:24:25 mac snowflake-proxy[846]: 2026/12/18 07:54:25 In the last 1h0m0s, there were 20 completed successful connections. Traffic Relayed ↓ 263443 KB (73.18 KB/s), ↑ 19047 KB (5.29 KB/s).
+Dec 18 14:24:25 mac snowflake-proxy[846]: 2026/12/18 08:54:25 In the last 1h0m0s, there were 24 completed successful connections. Traffic Relayed ↓ 214716 KB (59.64 KB/s), ↑ 18488 KB (5.14 KB/s).
+Dec 18 15:24:25 mac snowflake-proxy[846]: 2026/12/18 09:54:25 In the last 1h0m0s, there were 0 completed successful connections. Traffic Relayed ↓ 0 KB (0.00 KB/s), ↑ 0 KB (0.00 KB/s).
+Dec 18 16:24:25 mac snowflake-proxy[846]: 2026/12/18 10:54:25 In the last 1h0m0s, there were 0 completed successful connections. Traffic Relayed ↓ 0 KB (0.00 KB/s), ↑ 0 KB (0.00 KB/s).
+Dec 18 17:24:25 mac snowflake-proxy[846]: 2026/12/18 11:54:25 In the last 1h0m0s, there were 11 completed successful connections. Traffic Relayed ↓ 146055 KB (40.57 KB/s), ↑ 13699 KB (3.81 KB/s).
+Dec 18 18:24:25 mac snowflake-proxy[846]: 2026/12/18 12:54:25 In the last 1h0m0s, there were 23 completed successful connections. Traffic Relayed ↓ 465414 KB (129.28 KB/s), ↑ 28512 KB (7.92 KB/s).
+Dec 18 19:24:25 mac snowflake-proxy[846]: 2026/12/18 13:54:25 In the last 1h0m0s, there were 15 completed successful connections. Traffic Relayed ↓ 90713 KB (25.20 KB/s), ↑ 7350 KB (2.04 KB/s).
+Dec 18 20:24:25 mac snowflake-proxy[846]: 2026/12/18 14:54:25 In the last 1h0m0s, there were 13 completed successful connections. Traffic Relayed ↓ 50418 KB (14.01 KB/s), ↑ 7047 KB (1.96 KB/s).
+Dec 18 21:24:25 mac snowflake-proxy[846]: 2026/12/18 15:54:25 In the last 1h0m0s, there were 14 completed successful connections. Traffic Relayed ↓ 7609 KB (2.11 KB/s), ↑ 2222 KB (0.62 KB/s).
+Dec 18 22:24:25 mac snowflake-proxy[846]: 2026/12/18 16:54:25 In the last 1h0m0s, there were 17 completed successful connections. Traffic Relayed ↓ 13778 KB (3.83 KB/s), ↑ 2058 KB (0.57 KB/s).
+Dec 18 23:24:25 mac snowflake-proxy[846]: 2026/12/18 17:54:25 In the last 1h0m0s, there were 19 completed successful connections. Traffic Relayed ↓ 47777 KB (13.27 KB/s), ↑ 5881 KB (1.63 KB/s).
